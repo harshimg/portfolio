@@ -8,7 +8,7 @@ $("#year").textContent = new Date().getFullYear();
 
 /* ---------- Hero 3D ---------- */
 // Loaded dynamically so the rest of the page still works if WebGL / Three.js fails.
-const heroReady = import("./hero.js?v=3")
+const heroReady = import("./hero.js?v=4")
   .then((m) => m.initHero($(".hero__canvas"), { reduceMotion }))
   .catch((e) => {
     console.warn("3D scene unavailable:", e);
@@ -203,21 +203,3 @@ if (finePointer && !reduceMotion) {
   render();
   if (reduceMotion) { ax = ay = 0; render(); } else loop();
 })();
-
-/* ---------- Copy email ---------- */
-const toast = $(".toast");
-const showToast = (msg) => {
-  toast.textContent = msg;
-  toast.classList.add("is-on");
-  clearTimeout(showToast.t);
-  showToast.t = setTimeout(() => toast.classList.remove("is-on"), 2200);
-};
-$(".contact__email").addEventListener("click", async (e) => {
-  const email = e.currentTarget.dataset.email;
-  try {
-    await navigator.clipboard.writeText(email);
-    showToast("Email copied — talk soon!");
-  } catch {
-    location.href = `mailto:${email}`;
-  }
-});

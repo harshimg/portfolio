@@ -16,7 +16,7 @@ public/
   index.html            page content (edit text/projects here)
   404.html              custom not-found page
   assets/css/style.css  design tokens + all styles
-  assets/js/main.js     UI: loader, nav, reveals, counters, tilt, sphere, copy-email
+  assets/js/main.js     UI: loader, nav, reveals, counters, tilt, skill sphere
   assets/js/hero.js     Three.js hero scene
   assets/vendor/        three.module.min.js
   _headers              Cloudflare Pages security + cache headers
