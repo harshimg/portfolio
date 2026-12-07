@@ -38,5 +38,6 @@ npx wrangler@4 pages deploy public --project-name harshimg --branch main
 ## Editing notes
 
 - If you change the inline `<script type="importmap">` in `public/index.html`, update its `sha256-…` hash in the `Content-Security-Policy` line of `public/_headers`, or the 3D scene will be blocked in production.
+- After changing CSS, JS or images, bump the `?v=` number on their URLs in `index.html` (and `hero.js?v=` in `main.js`) — assets are cached for an hour, so without it visitors may get the old file with the new page.
 - Inline `style="…"` attributes are blocked by the CSP — put styles in `style.css`.
 - The site URL (`https://harshimg.pages.dev/`) appears in `index.html` (canonical/OG/JSON-LD), `robots.txt` and `sitemap.xml`. Change all three if you add a custom domain later.

@@ -8,7 +8,7 @@ $("#year").textContent = new Date().getFullYear();
 
 /* ---------- Hero 3D ---------- */
 // Loaded dynamically so the rest of the page still works if WebGL / Three.js fails.
-const heroReady = import("./hero.js")
+const heroReady = import("./hero.js?v=3")
   .then((m) => m.initHero($(".hero__canvas"), { reduceMotion }))
   .catch((e) => {
     console.warn("3D scene unavailable:", e);
