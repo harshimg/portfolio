@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Harsh Kumar — Full-Stack Developer & Product Builder</title>
-  <meta name="description" content="Harsh Kumar is a full-stack developer who designs, builds and ships live web products — TGDocs, PDFVoid, ResumeTerm, NanoLink, ReelBind and Daarks." />
+  <meta name="description" content="Harsh Kumar is a full-stack developer who designs, builds and ships live web products — TGDocs, PDFVoid, ResumeTerm and NanoLink." />
   <meta name="theme-color" content="#070707" />
   <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://harshimg.pages.dev/" />
@@ -93,7 +93,7 @@
         </div>
       </div>
       <div class="hero__meta wrap">
-        <div class="stat reveal"><span class="stat__num" data-count="6">0</span><span class="stat__plus">+</span><span class="stat__label">Live products shipped</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="4">0</span><span class="stat__plus">+</span><span class="stat__label">Live products shipped</span></div>
         <div class="stat reveal"><span class="stat__num" data-count="50">0</span><span class="stat__plus">+</span><span class="stat__label">In-browser PDF &amp; image tools</span></div>
         <div class="stat reveal"><span class="stat__num" data-count="1000">0</span><span class="stat__plus">+</span><span class="stat__label">Impressions on TGDocs</span></div>
         <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
@@ -117,7 +117,7 @@
             <h2 class="h2 reveal">Products I've <em>shipped</em>, end to end.</h2>
           </div>
           <p class="body reveal">
-            Each of these is live and built solo — from first sketch to the DNS record. Hover a card to tilt it,
+            Each of these is live and built solo — from first sketch to the DNS record. Hover a card to scroll through the real site,
             click through to try the real thing.
           </p>
         </div>
@@ -125,29 +125,20 @@
         <div class="projects">
           <!-- TGDocs -->
           <article class="card card--feature reveal" data-tilt>
-            <a class="card__link" href="https://tgdocs.com" target="_blank" rel="noopener" aria-label="Open TGDocs (tgdocs.com)"></a>
+            <a class="card__link" href="https://tgdocs.com" target="_blank" rel="noopener" aria-label="Visit TGDocs (tgdocs.com)"></a>
             <div class="thumb thumb--tg">
-              <div class="mock mock--files" aria-hidden="true">
-                <div class="mock__bar"><i></i><i></i><i></i><b>tgdocs.com/drive</b></div>
-                <div class="mock__body">
-                  <div class="mock__side"><s></s><s></s><s></s><s></s></div>
-                  <div class="mock__grid">
-                    <div class="file"><u class="pdf"></u><s></s></div>
-                    <div class="file"><u class="img"></u><s></s></div>
-                    <div class="file"><u class="doc"></u><s></s></div>
-                    <div class="file"><u class="zip"></u><s></s></div>
-                    <div class="file"><u class="img"></u><s></s></div>
-                    <div class="file"><u class="pdf"></u><s></s></div>
-                  </div>
-                </div>
-              </div>
+              <figure class="browser browser--static">
+                <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">tgdocs.com</span></div>
+                <div class="browser__view"><img src="/assets/img/work/tgdocs.webp" width="1200" height="750" alt="TGDocs homepage: Your Cloud Drive, Powered by Telegram" loading="lazy" decoding="async" /></div>
+              </figure>
+              <span class="visit" aria-hidden="true">Visit tgdocs.com ↗</span>
             </div>
             <div class="card__body">
               <div class="card__head">
                 <h3>TGDocs</h3>
                 <span class="tag tag--live"><span class="dot"></span>Live · 1,000+ impressions</span>
               </div>
-              <p>Cloud storage that uses Telegram as its file-storage layer. Upload, organise and browse documents through a clean, accessible file interface built on the Telegram API.</p>
+              <p>Cloud storage that uses Telegram as its file-storage layer. Upload, organise and browse documents through a clean, accessible, Drive-style interface built on the Telegram API.</p>
               <ul class="chips"><li>Telegram API</li><li>Cloud storage</li><li>File browser UI</li></ul>
             </div>
             <span class="badge" aria-hidden="true">↗</span>
@@ -155,13 +146,13 @@
 
           <!-- PDFVoid -->
           <article class="card reveal" data-tilt>
-            <a class="card__link" href="https://pdfvoid.com" target="_blank" rel="noopener" aria-label="Open PDFVoid (pdfvoid.com)"></a>
+            <a class="card__link" href="https://pdfvoid.com" target="_blank" rel="noopener" aria-label="Visit PDFVoid (pdfvoid.com)"></a>
             <div class="thumb thumb--pdf">
-              <div class="mock mock--tools" aria-hidden="true">
-                <div class="tool">Merge</div><div class="tool">Split</div><div class="tool">Compress</div>
-                <div class="tool">To JPG</div><div class="tool">Rotate</div><div class="tool">OCR</div>
-                <div class="tool">Sign</div><div class="tool">Watermark</div><div class="tool tool--more">+42</div>
-              </div>
+              <figure class="browser">
+                <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">pdfvoid.com</span></div>
+                <div class="browser__view"><img src="/assets/img/work/pdfvoid.webp" width="1200" height="2167" alt="PDFVoid homepage with a grid of private, in-browser PDF tools" loading="lazy" decoding="async" /></div>
+              </figure>
+              <span class="visit" aria-hidden="true">Visit pdfvoid.com ↗</span>
             </div>
             <div class="card__body">
               <div class="card__head"><h3>PDFVoid</h3><span class="tag">50+ tools</span></div>
@@ -173,13 +164,13 @@
 
           <!-- ResumeTerm -->
           <article class="card reveal" data-tilt>
-            <a class="card__link" href="https://resumeterm.com" target="_blank" rel="noopener" aria-label="Open ResumeTerm (resumeterm.com)"></a>
+            <a class="card__link" href="https://resumeterm.com" target="_blank" rel="noopener" aria-label="Visit ResumeTerm (resumeterm.com)"></a>
             <div class="thumb thumb--resume">
-              <div class="mock mock--resume" aria-hidden="true">
-                <div class="page"><b></b><s></s><s class="w60"></s><hr /><s></s><s class="w80"></s><s class="w70"></s><hr /><s class="w50"></s><s></s></div>
-                <div class="score"><span>ATS</span><strong>92</strong></div>
-                <div class="ai">✦ AI rewrite</div>
-              </div>
+              <figure class="browser">
+                <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">resumeterm.com</span></div>
+                <div class="browser__view"><img src="/assets/img/work/resumeterm.webp" width="1200" height="2167" alt="ResumeTerm homepage: Resumes recruiters finish reading, with template gallery" loading="lazy" decoding="async" /></div>
+              </figure>
+              <span class="visit" aria-hidden="true">Visit resumeterm.com ↗</span>
             </div>
             <div class="card__body">
               <div class="card__head"><h3>ResumeTerm</h3><span class="tag">AI-assisted</span></div>
@@ -189,62 +180,23 @@
             <span class="badge" aria-hidden="true">↗</span>
           </article>
 
-          <!-- ReelBind -->
-          <article class="card reveal" data-tilt>
-            <a class="card__link" href="https://reelbind.com" target="_blank" rel="noopener" aria-label="Open ReelBind (reelbind.com)"></a>
-            <div class="thumb thumb--reel">
-              <div class="mock mock--reel" aria-hidden="true">
-                <div class="phone"><span class="rank">#1</span><span class="cap">word <b>by</b> word</span></div>
-                <div class="timeline"><i></i><i></i><i></i><i></i></div>
-              </div>
-            </div>
-            <div class="card__body">
-              <div class="card__head"><h3>ReelBind</h3><span class="tag">Video editor</span></div>
-              <p>An in-browser AI video ranking editor for Shorts, Reels &amp; TikTok — word-synced captions, clip ranking, trimming and 9:16 MP4 export.</p>
-              <ul class="chips"><li>Browser video</li><li>Auto captions</li></ul>
-            </div>
-            <span class="badge" aria-hidden="true">↗</span>
-          </article>
-
           <!-- NanoLink -->
           <article class="card reveal" data-tilt>
-            <a class="card__link" href="https://noink.ink" target="_blank" rel="noopener" aria-label="Open NanoLink (noink.ink)"></a>
+            <a class="card__link" href="https://noink.ink" target="_blank" rel="noopener" aria-label="Visit NanoLink (noink.ink)"></a>
             <div class="thumb thumb--link">
-              <div class="mock mock--link" aria-hidden="true">
-                <div class="url url--long">https://example.com/a/very/long/path?utm=…</div>
-                <div class="arrow">↓</div>
-                <div class="url url--short">noink.ink/<b>x7k</b></div>
-              </div>
+              <figure class="browser">
+                <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">noink.ink</span></div>
+                <div class="browser__view"><img src="/assets/img/work/nanolink.webp" width="1200" height="2167" alt="NanoLink homepage: Shorten any link, share everywhere" loading="lazy" decoding="async" /></div>
+              </figure>
+              <span class="visit" aria-hidden="true">Visit noink.ink ↗</span>
             </div>
             <div class="card__body">
               <div class="card__head"><h3>NanoLink</h3><span class="tag">noink.ink</span></div>
-              <p>A URL shortener with link management, backed by Supabase and deployed on Vercel + Cloudflare.</p>
+              <p>A URL shortener with custom slugs and link management, backed by Supabase and deployed on Vercel + Cloudflare.</p>
               <ul class="chips"><li>Supabase</li><li>PostgreSQL</li><li>Edge</li></ul>
             </div>
             <span class="badge" aria-hidden="true">↗</span>
           </article>
-
-          <!-- Daarks -->
-          <article class="card reveal" data-tilt>
-            <a class="card__link" href="https://daarks.com" target="_blank" rel="noopener" aria-label="Open Daarks (daarks.com)"></a>
-            <div class="thumb thumb--daarks">
-              <div class="mock mock--daarks" aria-hidden="true">
-                <div class="tile">Tools</div><div class="tile">Games</div><div class="tile">Stories</div><div class="tile">Extensions</div>
-                <div class="langs">EN · DE · ES · FR · HI · +7</div>
-              </div>
-            </div>
-            <div class="card__body">
-              <div class="card__head"><h3>Daarks</h3><span class="tag">Monorepo</span></div>
-              <p>One home for free tools, games, stories and browser extensions — no sign-up, no clutter, in 12 languages.</p>
-              <ul class="chips"><li>Turborepo</li><li>Next.js static export</li><li>i18n</li></ul>
-            </div>
-            <span class="badge" aria-hidden="true">↗</span>
-          </article>
-        </div>
-
-        <div class="also reveal">
-          <span class="also__label mono">Currently building</span>
-          <p><strong>UrbanXRapid</strong> — instant-dispatch home services platform (Node, Socket.io, PostGIS, Expo). &nbsp;·&nbsp; <strong>CleanTube</strong> — a browser extension for a calmer YouTube.</p>
         </div>
       </div>
     </section>
